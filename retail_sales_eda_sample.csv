@@ -1,0 +1,31 @@
+OrderID,OrderDate,CustomerID,City,Category,Product,Quantity,UnitPrice_INR,SalesChannel,Revenue_INR
+ORD1001,2026-01-03,CUST001,Chennai,Electronics,Wireless Mouse,2,599.0,Online,1198.0
+ORD1002,2026-01-04,CUST002,Coimbatore,Clothing,Cotton T-Shirt,3,399.0,In-store,1197.0
+ORD1003,2026-01-06,CUST003,Madurai,Home & Kitchen,Water Bottle,2,249.0,Online,498.0
+ORD1004,2026-01-08,CUST004,Chennai,Electronics,USB-C Cable,4,199.0,Online,796.0
+ORD1005,2026-01-10,CUST001,Chennai,Home & Kitchen,Storage Box,1,499.0,In-store,499.0
+ORD1006,2026-01-12,CUST005,Salem,Clothing,Jeans,1,1299.0,Online,1299.0
+ORD1007,2026-01-15,CUST006,Tiruchirappalli,Electronics,Bluetooth Speaker,1,1799.0,In-store,1799.0
+ORD1008,2026-01-18,CUST007,Chennai,Grocery,Coffee Pack,2,349.0,Online,698.0
+ORD1009,2026-01-20,CUST008,Coimbatore,Home & Kitchen,Desk Lamp,1,899.0,Online,899.0
+ORD1010,2026-01-23,CUST009,Madurai,Clothing,Hoodie,1,999.0,In-store,999.0
+ORD1011,2026-02-02,CUST010,Chennai,Electronics,Wireless Mouse,3,599.0,Online,1797.0
+ORD1012,2026-02-04,CUST002,Coimbatore,Grocery,Tea Pack,2,199.0,In-store,398.0
+ORD1013,2026-02-07,CUST003,Madurai,Electronics,Keyboard,1,899.0,Online,899.0
+ORD1014,2026-02-09,CUST011,Erode,Clothing,Cotton T-Shirt,2,399.0,Online,798.0
+ORD1015,2026-02-12,CUST004,Chennai,Home & Kitchen,Cookware Set,1,2499.0,In-store,2499.0
+ORD1016,2026-02-15,CUST005,Salem,Electronics,USB-C Cable,5,199.0,Online,995.0
+ORD1017,2026-02-18,CUST006,Tiruchirappalli,Grocery,Coffee Pack,3,349.0,Online,1047.0
+ORD1018,2026-02-21,CUST007,Chennai,Clothing,Jeans,2,1299.0,In-store,2598.0
+ORD1019,2026-02-24,CUST008,Coimbatore,Electronics,Bluetooth Speaker,1,1799.0,Online,1799.0
+ORD1020,2026-02-26,CUST009,Madurai,Home & Kitchen,Storage Box,2,499.0,Online,998.0
+ORD1021,2026-03-01,CUST010,Chennai,Grocery,Tea Pack,4,199.0,Online,796.0
+ORD1022,2026-03-03,CUST001,Chennai,Electronics,Keyboard,1,899.0,In-store,899.0
+ORD1023,2026-03-06,CUST002,Coimbatore,Clothing,Hoodie,2,999.0,Online,1998.0
+ORD1024,2026-03-08,CUST003,Madurai,Home & Kitchen,Desk Lamp,2,899.0,Online,1798.0
+ORD1025,2026-03-11,CUST011,Erode,Electronics,Wireless Mouse,1,599.0,In-store,599.0
+ORD1026,2026-03-14,CUST004,Chennai,Grocery,Coffee Pack,2,349.0,Online,698.0
+ORD1027,2026-03-17,CUST005,Salem,Clothing,Cotton T-Shirt,4,399.0,Online,1596.0
+ORD1028,2026-03-20,CUST006,Tiruchirappalli,Home & Kitchen,Water Bottle,3,249.0,In-store,747.0
+ORD1029,2026-03-23,CUST007,Chennai,Electronics,USB-C Cable,2,199.0,Online,398.0
+ORD1030,2026-03-26,CUST008,Coimbatore,Clothing,Jeans,1,1299.0,Online,1299.0
